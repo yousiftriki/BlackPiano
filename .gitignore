@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Raw client assets (unreviewed, large). Only approved, processed files in /public are published.
+imgages/
